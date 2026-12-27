@@ -2,6 +2,8 @@
 
 Desarrollador Full Stack en Bucaramanga, Colombia. Construyo software a medida para empresas desde 2018 a través de [Polyform Solutions](https://polyformsolutions.com).
 
+Integro agentes y herramientas de IA en mi flujo diario de desarrollo para entregar más rápido sin ceder en arquitectura, pruebas ni mantenibilidad.
+
 > Soy un desarrollador de los que siempre hubo y de los que siempre se necesitan. Dime cuál es el objetivo e iremos tras él.
 
 ## Qué construyo
@@ -9,6 +11,7 @@ Desarrollador Full Stack en Bucaramanga, Colombia. Construyo software a medida p
 - **POS, inventario y contabilidad** para negocios con múltiples sedes (desarrollo propio y personalización sobre Dolibarr ERP).
 - **Aplicaciones web y SaaS de gestión** a medida, incluyendo plataformas administrativas para colegios y jardines infantiles.
 - **Apps móviles multiplataforma** con Flutter.
+- **Integraciones y automatizaciones con IA** conectadas a los procesos y sistemas existentes de cada empresa.
 - **Plataformas de formación (e-learning)** sobre WordPress y LMS.
 - **Servidores Linux en producción**: puesta en marcha, despliegues, copias de respaldo, monitoreo y seguridad.
 
