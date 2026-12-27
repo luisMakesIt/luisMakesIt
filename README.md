@@ -96,7 +96,7 @@ Desde 2018 desarrollo de forma independiente.
 - Doy soporte técnico en macOS, Linux y Windows: instalación, configuración, mantenimiento y solución de problemas.
 - Administro servidores Linux: puesta en marcha, actualizaciones, seguridad básica, copias de respaldo y monitoreo.
 - Tecnólogo en Análisis y Desarrollo de Software y estudiante de Ingeniería de Sistemas.
-- Diplomado de la Universidad Nacional de Colombia y formación con Oracle.
+- Diplomado de la Universidad Nacional de Colombia y capacitación certificada de Oracle.
 
 > _"Primero entiende el problema, después escribe el código."_
 
