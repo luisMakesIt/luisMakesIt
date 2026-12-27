@@ -34,34 +34,7 @@ async function runGraphql(query, variables = {}) {
   return payload.data;
 }
 
-async function fetchTotalStars() {
-  let totalStars = 0;
-  let cursor = null;
-  let hasNextPage = true;
-
-  while (hasNextPage) {
-    const data = await runGraphql(
-      `query($cursor: String) {
-        viewer {
-          repositories(first: 100, after: $cursor, ownerAffiliations: OWNER, isFork: false) {
-            pageInfo { hasNextPage endCursor }
-            nodes { stargazerCount }
-          }
-        }
-      }`,
-      { cursor }
-    );
-
-    const repositories = data.viewer.repositories;
-    totalStars += repositories.nodes.reduce((sum, repo) => sum + repo.stargazerCount, 0);
-    hasNextPage = repositories.pageInfo.hasNextPage;
-    cursor = repositories.pageInfo.endCursor;
-  }
-
-  return totalStars;
-}
-
-function buildStatsBlock({ contributions, privateContributions, pullRequests, stars, repositories }) {
+function buildStatsBlock({ contributions, privateContributions, pullRequests, repositories }) {
   const formatNumber = (value) => value.toLocaleString("es-CO");
   const updatedAt = new Intl.DateTimeFormat("es-CO", {
     month: "long",
@@ -70,15 +43,13 @@ function buildStatsBlock({ contributions, privateContributions, pullRequests, st
   }).format(new Date());
 
   return `<!-- STATS:START -->
-> Datos reales actualizados a ${updatedAt} _(incluye actividad en repos privados)_
+_Actualizado a ${updatedAt} (incluye actividad en repos privados)._
 
-| | |
+| Métrica | Total |
 |---|---|
-| 🔥 Contribuciones (último año) | **${formatNumber(contributions)}** |
-| 🔒 De ellas, en repos privados | **${formatNumber(privateContributions)}** |
-| 🔀 Pull Requests | **${formatNumber(pullRequests)}** |
-| ⭐ Stars recibidas | **${formatNumber(stars)}** |
-| 📦 Repositorios | **${formatNumber(repositories)}** |
+| Contribuciones (último año) | **${formatNumber(contributions)}** (${formatNumber(privateContributions)} en repos privados) |
+| Pull Requests | **${formatNumber(pullRequests)}** |
+| Repositorios | **${formatNumber(repositories)}** |
 <!-- STATS:END -->`;
 }
 
@@ -96,13 +67,10 @@ async function main() {
     }
   `);
 
-  const stars = await fetchTotalStars();
-
   const statsBlock = buildStatsBlock({
     contributions: summary.viewer.contributionsCollection.contributionCalendar.totalContributions,
     privateContributions: summary.viewer.contributionsCollection.restrictedContributionsCount,
     pullRequests: summary.viewer.pullRequests.totalCount,
-    stars,
     repositories: summary.viewer.repositories.totalCount,
   });
 
