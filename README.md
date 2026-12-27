@@ -6,7 +6,7 @@
 
 Construyo software a la medida para empresas: aplicaciones web, apps móviles, plataformas educativas, puntos de venta y sistemas contables. Trabajo con la mira puesta en el objetivo del negocio, buscando alta eficiencia y la menor fricción posible con la forma en que cada equipo ya trabaja.
 
-Desde 2018 desarrollo de forma independiente bajo [**Polyform Solutions**](https://polyformsolutions.com).
+Desde 2018 desarrollo de forma independiente.
 
 🔭 Aquí encuentras parte de mi trabajo. Date una vuelta por los repos fijados 👇
 
