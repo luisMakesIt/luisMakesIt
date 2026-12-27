@@ -56,7 +56,7 @@ Desde 2018 desarrollo de forma independiente.
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 
-**Soporte y sistemas operativos**
+**Soporte, sistemas operativos y servidores**
 
 ![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -94,6 +94,7 @@ Desde 2018 desarrollo de forma independiente.
 - Me gusta resolver problemas reales con software, no acumular tecnologías por moda.
 - Creo en los fundamentos: entender el porqué antes que el cómo.
 - Doy soporte técnico en macOS, Linux y Windows: instalación, configuración, mantenimiento y solución de problemas.
+- Administro servidores Linux: puesta en marcha, actualizaciones, seguridad básica, copias de respaldo y monitoreo.
 - Tecnólogo en Análisis y Desarrollo de Software, diplomado de la Universidad Nacional de Colombia con aval de Oracle, y estudiante de Ingeniería de Sistemas.
 
 > _"Primero entiende el problema, después escribe el código."_
