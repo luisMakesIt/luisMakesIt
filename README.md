@@ -88,7 +88,6 @@ Desde 2018 desarrollo de forma independiente.
 - Me gusta resolver problemas reales con software, no acumular tecnologías por moda.
 - Creo en los fundamentos: entender el porqué antes que el cómo.
 - Tecnólogo en Análisis y Desarrollo de Software, diplomado en Oracle de la Universidad Nacional y estudiante de Ingeniería de Sistemas.
-- Últimamente: apps nativas para macOS en Swift.
 
 > _"Primero entiende el problema, después escribe el código."_
 
