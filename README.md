@@ -1,10 +1,24 @@
-# Hola, soy Luis Sanchez 👋
+# Hola, soy Luis Sánchez 👋
 
-### Full Stack Developer
+### Full Stack Developer · Bucaramanga, Colombia 🇨🇴
 
-Construyo aplicaciones web de punta a punta, del diseño de la interfaz a la lógica del servidor. Me enfoco en código limpio, arquitecturas mantenibles y experiencias de usuario rápidas.
+> _Soy un desarrollador de los que siempre hubo y de los que siempre se necesitan. Dime cuál es el objetivo e iremos tras él._
 
-🔭 Acá vas a encontrar mis proyectos. Date una vuelta por los repos fijados 👇
+Construyo software a la medida para empresas: aplicaciones web, apps móviles, plataformas educativas, puntos de venta y sistemas contables. Trabajo con la mira puesta en el objetivo del negocio, buscando alta eficiencia y la menor fricción posible con la forma en que cada equipo ya trabaja.
+
+Desde 2018 desarrollo de forma independiente bajo [**Polyform Solutions**](https://polyformsolutions.com).
+
+🔭 Aquí encuentras parte de mi trabajo. Date una vuelta por los repos fijados 👇
+
+---
+
+### 🧩 Lo que construyo
+
+- **Plataformas web y portales** para empresas e instituciones.
+- **Apps móviles** multiplataforma con Flutter.
+- **E-learning** sobre WordPress y LMS.
+- **Punto de venta y ERP** (POS, inventario, contabilidad) adaptados a negocios con varias sedes.
+- **SaaS** de gestión, como herramientas para colegios y jardines infantiles.
 
 ---
 
@@ -24,19 +38,22 @@ Construyo aplicaciones web de punta a punta, del diseño de la interfaz a la ló
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 
-**Mobile**
+**CMS y ERP**
+
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![Drupal](https://img.shields.io/badge/Drupal-0678BE?style=for-the-badge&logo=drupal&logoColor=white)
+![Dolibarr](https://img.shields.io/badge/Dolibarr_ERP-263C5C?style=for-the-badge&logoColor=white)
+
+**Mobile y escritorio**
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-
-**macOS**
-
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 
 **Bases de datos**
@@ -44,11 +61,7 @@ Construyo aplicaciones web de punta a punta, del diseño de la interfaz a la ló
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-
-**Infra**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
 ---
 
@@ -66,13 +79,21 @@ Construyo aplicaciones web de punta a punta, del diseño de la interfaz a la ló
 | 📦 Repositorios | **194** |
 <!-- STATS:END -->
 
+> La mayor parte de mi trabajo vive en repos privados de clientes.
+
 ---
 
 ### 💬 Sobre mí
 
 - Me gusta resolver problemas reales con software, no acumular tecnologías por moda.
 - Creo en los fundamentos: entender el porqué antes que el cómo.
-- Siempre aprendiendo algo nuevo del ecosistema React y del backend.
-- Últimamente: apps nativas para macOS en Swift y herramientas para orquestar agentes de IA.
+- Tecnólogo en Análisis y Desarrollo de Software (SENA) y estudiante de Ingeniería de Sistemas.
+- Últimamente: apps nativas para macOS en Swift.
 
-> _"Primero entendé el problema, después escribí el código."_
+> _"Primero entiende el problema, después escribe el código."_
+
+---
+
+### 📫 Contacto
+
+[![Web](https://img.shields.io/badge/polyformsolutions.com-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://polyformsolutions.com)
